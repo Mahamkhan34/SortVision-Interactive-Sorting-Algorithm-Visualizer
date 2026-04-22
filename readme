@@ -1,0 +1,75 @@
+
+
+SortVision is a Python project that visually demonstrates how different sorting algorithms work. It provides animated step-by-step execution of sorting techniques, making it easier for students and beginners to understand algorithm behavior.
+
+ Features
+
+* Visual representation of sorting algorithms using bar charts
+* Step-by-step animation of:
+
+  * Insertion Sort
+  * Merge Sort
+  * Simulated Timsort
+* Dynamic speed adjustment based on input size
+* Displays execution time and sorting progress
+* Works in both Jupyter/Colab and standard Python environments
+
+ Technologies Used
+
+* Python
+* Matplotlib
+* NumPy
+
+ Installation
+
+1. Clone the repository:
+
+   bash
+   git clone https://github.com/your-username/sortvision-sorting-visualizer.git
+   cd sortvision-sorting-visualizer
+
+2. Install dependencies:
+
+   `bash
+   pip install matplotlib numpy
+    Usage
+
+Run the Python script:
+bash
+python sorting_visualizer.py
+
+Then:
+
+1. Enter number of elements (1–100)
+2. Choose sorting algorithm:
+
+   * 1 → Insertion Sort
+   * 2 → Merge Sort
+   * 3 → Timsort
+3. Watch the animation!
+
+Algorithms Included
+
+🔹 Insertion Sort
+
+* Builds sorted array one element at a time
+* Best for small datasets
+
+ 🔹 Merge Sort
+
+* Divide and conquer approach
+* Efficient for large datasets
+
+🔹 Timsort (Simulated)
+
+* Hybrid sorting algorithm used in Python
+* Combines insertion sort and merge sort concepts
+
+ Learning Objectives
+
+* Understand how sorting algorithms work internally
+* Compare algorithm efficiency visually
+* Learn time complexity behavior through animation
+
+## 📜 Licen
+This project is open-source and available under the MIT License.
